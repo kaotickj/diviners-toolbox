@@ -1,0 +1,139 @@
+.tarot-reader {
+  --tarot-border: #76558b80;
+  --tarot-gold: #e7c68f;
+  --tarot-muted: #bfa9cb;
+  margin: 1.25rem 0 2.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--tarot-border);
+  border-radius: 6px;
+  background: radial-gradient(ellipse at top left, #352140, #20162b 57%);
+}
+.tarot-reader [hidden] { display: none !important; }
+.tarot-reader .tarot-reader-heading h2 { margin: 0 0 .45rem; font-size: clamp(1.6rem, 3vw, 2rem); }
+.tarot-reader .tarot-reader-heading p { color: #ddcde4; margin-bottom: 1.25rem; }
+.tarot-setup { max-width: 42rem; }
+.tarot-setup label, .tarot-contemplation-form label { display: block; margin-bottom: .35rem; color: #f0def5; font-weight: 600; }
+.tarot-setup label span { color: var(--tarot-muted); font-weight: 400; font-size: .84rem; }
+.tarot-setup .form-control, .tarot-contemplation-form .form-select {
+  background-color: #170f21;
+  color: #f2e8f7;
+  border-color: #8d70a0;
+}
+.tarot-setup .form-control { padding: .65rem .75rem; resize: vertical; }
+.tarot-setup .form-text { margin-bottom: 1rem; color: var(--tarot-muted); }
+.tarot-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.tarot-stage { color: #e6d5ef; margin: 0 0 .75rem; }
+.tarot-session-question {
+  padding: .65rem .85rem;
+  background: #140d20;
+  border-left: 2px solid var(--tarot-gold);
+  margin: 0 0 1rem;
+  overflow-wrap: anywhere;
+}
+.tarot-workspace {
+  display: grid;
+  grid-template-columns: minmax(13rem, .85fr) minmax(0, 1.15fr);
+  margin-top: 1.45rem;
+  gap: 1.15rem;
+  align-items: start;
+}
+.tarot-board-wrap, .tarot-notes {
+  min-width: 0;
+  padding: .9rem;
+  border: 1px solid var(--tarot-border);
+  border-radius: 4px;
+  background: #171021;
+}
+.tarot-reader .tarot-subheading { font-size: 1.16rem; color: var(--tarot-gold); margin: 0 0 .75rem; }
+.tarot-reader ol.tarot-board, .tarot-reader ol.tarot-note-list { list-style: none; padding: 0; margin: 0; }
+.tarot-board {
+  max-width: 21rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: .45rem .4rem;
+  margin-inline: auto !important;
+}
+.tarot-board .tarot-slot { margin: 0; min-width: 0; text-align: center; }
+.tarot-card-back,
+.tarot-board .tarot-card-image {
+  display: block;
+  margin: 0 auto;
+  width: min(100%, 5rem);
+  aspect-ratio: 5 / 8.6;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+}
+.tarot-card-back {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--tarot-gold);
+  background: repeating-linear-gradient(45deg, #362145 0, #362145 .53rem, #3d2750 .53rem, #3d2750 .6rem);
+  border: 1px solid #9672aa;
+  font: 1.14rem Georgia, serif;
+}
+.tarot-card-back::before {
+  content: '';
+  position: absolute;
+  inset: .24rem;
+  border: 1px solid #b88fc65c;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.tarot-card-back span {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: #21132b;
+  border: 1px solid #81589a;
+  z-index: 1;
+}
+.tarot-card-reversed { transform: rotate(180deg); }
+.tarot-slot-caption { display: block; min-height: 1.32em; margin-top: .2rem; color: #cdafd8; font-size: .7rem; line-height: 1.3; overflow-wrap: anywhere; }
+.tarot-slot.is-revealed .tarot-slot-caption { color: #f0d8ad; }
+.tarot-note-list:empty::before { content: 'Turn the first two cards to begin.'; color: var(--tarot-muted); font-size: .87rem; }
+.tarot-reading-note { margin: 0 !important; padding: .82rem 0; border-top: 1px solid var(--tarot-border); }
+.tarot-reader .tarot-position-label { margin: 0 0 .15rem; font-size: .78rem; color: var(--tarot-gold); font-weight: 600; }
+.tarot-reader .tarot-reading-card { color: #f6e7fe; font-size: 1.17rem; margin: .12rem 0 .4rem; }
+.tarot-orientation {
+  display: inline-block;
+  font: .72rem/1.2 var(--bs-font-sans-serif);
+  color: #efd7f5;
+  border: 1px solid #846398;
+  padding: .15rem .3rem;
+  border-radius: 3px;
+  vertical-align: .12em;
+}
+.tarot-reader .tarot-position-note,
+.tarot-reader .tarot-reading-meaning,
+.tarot-reader .tarot-reading-prompt { margin: 0 0 .4rem; font-size: .91rem; line-height: 1.6; }
+.tarot-reader .tarot-position-note { color: var(--tarot-muted); }
+.tarot-reader .tarot-reading-prompt { color: #e8c995; margin-bottom: 0; }
+.tarot-reader details.tarot-extra { margin-top: 1rem; border-top: 1px solid var(--tarot-border); }
+.tarot-reader details.tarot-extra summary { color: #efdbf7; padding: .8rem 0 .1rem; cursor: pointer; }
+.tarot-extra-body { padding: .65rem 0 .45rem; }
+.tarot-extra-body > p { margin-bottom: .75rem; }
+.tarot-contemplation-form { max-width: 23rem; }
+.tarot-contemplation-form button { margin-top: .65rem; }
+.tarot-contemplation-result { display: grid; grid-template-columns: minmax(5rem, 8rem) minmax(0, 1fr); align-items: start; gap: .9rem; margin: 1.2rem 0; }
+.tarot-contemplation-card { margin: 0; }
+.tarot-contemplation-card img { width: 100%; height: auto; border-radius: 3px; }
+.tarot-contemplation-note h5 { margin: 0 0 .5rem; color: #eddbf0; }
+.tarot-credits { margin-top: .9rem; margin-bottom: 0 !important; }
+.tarot-gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(8rem,100%),1fr)); gap: .65rem; }
+.tarot-gallery details { background: #171021; border: 1px solid var(--tarot-border); border-radius: 4px; min-width: 0; }
+.tarot-reader .tarot-gallery summary { padding: .6rem; cursor: pointer; }
+.tarot-gallery img { width: min(100%, 7.45rem); height: auto; display: block; margin: 0 auto .45rem; border-radius: 3px; }
+.tarot-gallery .tarot-gallery-name { display: block; color: #f3e3fa; font-size: .85rem; line-height: 1.4; }
+.tarot-card-notes { border-top: 1px solid var(--tarot-border); padding: .6rem; }
+.tarot-card-notes p { margin-bottom: .42rem; font-size: .81rem; line-height: 1.55; }
+.tarot-card-notes p:last-child { margin: 0; }
+@media (max-width: 700px) {
+  .tarot-workspace { grid-template-columns: 1fr; }
+  .tarot-board-wrap { padding: .7rem; }
+  .tarot-contemplation-result { grid-template-columns: minmax(4.5rem, 6rem) minmax(0, 1fr); }
+}
