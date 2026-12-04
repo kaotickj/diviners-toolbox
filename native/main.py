@@ -42,7 +42,7 @@ def create_window(root, tool, data_dir):
     title = TOOLS[tool][0] if tool else "Diviners Toolbox"
     root.title(title)
     root.geometry("920x700" if tool != "numerology" else "670x510")
-    root.minsize(600, 500)
+    root.minsize(700 if tool in (None, "tarot") else 600, 530)
     ui.apply_theme(root)
     body = ttk.Frame(root, padding=(20, 16, 20, 10))
     body.pack(fill="both", expand=True)

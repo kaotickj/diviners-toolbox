@@ -1,5 +1,6 @@
 """Native Major Arcana reader for the Covenstead desktop toolbox."""
 
+from io import BytesIO
 import json
 from pathlib import Path
 from random import SystemRandom
@@ -122,7 +123,7 @@ class TarotPanel(ttk.Frame):
         self.reset_reading(focus=False)
 
     def _art(self, card, height, reversed_=False):
-        from PIL import Image, ImageTk
+        from PIL import Image
 
         key = (card["number"], height, reversed_)
         if key not in self.images:
@@ -131,7 +132,9 @@ class TarotPanel(ttk.Frame):
             art.thumbnail((height, height), Image.Resampling.LANCZOS)
             if reversed_:
                 art = art.transpose(Image.Transpose.ROTATE_180)
-            self.images[key] = ImageTk.PhotoImage(art, master=self)
+            with BytesIO() as png:
+                art.save(png, format="PNG")
+                self.images[key] = tk.PhotoImage(data=png.getvalue(), format="png", master=self)
         return self.images[key]
 
     def _make_hexagram(self, frame):
