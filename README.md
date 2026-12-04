@@ -1,22 +1,26 @@
 # Diviners Toolbox
 
-Portable editions of the Covenstead’s Numerology, Rune Readings, and Tarot Reader. Download any of the three apps separately or use the suite to switch between them.
+Desktop editions of the Covenstead’s Numerology, Rune Readings, and Tarot Reader. Each tool is available on its own. The suite includes all three in a tabbed window.
 
 ## Run
 
-Extract the whole ZIP and open its launcher. Windows uses an `.exe`, and Linux uses an x86-64 executable. The launcher opens the local `index.html` in your default browser. You can also open that file directly. The applets need no network connection to calculate or draw. External source links open only when selected.
+Download an archive for Windows x64 or Linux x86-64 from the [releases page](https://github.com/kaotickj/diviners-toolbox/releases) and extract it. Open the named executable from the extracted folder. On Linux you can also run it from the terminal, for example with `./Diviners-Toolbox`. The Tk desktop apps work offline.
 
 ## Build
 
-Run these commands with Python 3.13 on Windows x64 or Linux x86-64.
+Use Python 3.13 with Tcl/Tk on Windows x64 or Linux x86-64. Headless Linux builds also need Xvfb to test the packaged windows.
 
 ```text
-python -m pip install pyinstaller==6.22.3
+python -m pip install -r requirements-build.txt
 python tools/build.py
 ```
 
-Each build writes four ZIPs and a SHA-256 manifest under `release/`. The [Portable builds workflow](.github/workflows/portable.yml) makes the same packages on Windows and Ubuntu runners. Open a completed workflow run to find its artifacts.
+The build opens and exercises each extracted executable before writing its checksums under `release/`. The [Portable builds workflow](.github/workflows/portable.yml) builds and tests the ZIPs on Windows and Ubuntu.
+
+To launch the suite from source, run `python -m native.main` from the repository root.
 
 ## Sources and credits
 
-The applets retain the Covenstead’s calculation rules, reader texts and source notes. The tarot reader uses Donald Michael Kraig’s Split Hexagram and contemplation methods. Pamela Colman Smith’s 1910 Pamela-A illustrations are credited in the reader. The rune font’s SIL Open Font License and the bundled Bootstrap and Python license notices travel with the packages.
+The apps retain the Covenstead’s calculation rules, reader texts, and source notes. The tarot reader uses Donald Michael Kraig’s Split Hexagram and contemplation methods and includes Pamela Colman Smith’s 1910 Pamela-A card illustrations. The rune reader uses Noto Sans Runic. The archives include the applicable font and runtime license notices.
+
+The original [portable web packages](https://github.com/kaotickj/diviners-toolbox/releases/tag/v1.0.0) remain available in the v1.0.0 release.

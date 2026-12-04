@@ -1,0 +1,666 @@
+{
+  "spread": {
+    "id": "split-hexagram",
+    "label": "Split Hexagram",
+    "questionPrompt": "What might follow if I take this specific action now?",
+    "positions": [
+      {
+        "number": 1,
+        "label": "Unknown spiritual influence",
+        "detail": "Read with position 2 as the two spiritual influences outside your present awareness.",
+        "row": 1,
+        "column": 1
+      },
+      {
+        "number": 2,
+        "label": "Stronger unknown spiritual influence",
+        "detail": "Read with position 1 and give this influence greater weight.",
+        "row": 1,
+        "column": 3
+      },
+      {
+        "number": 3,
+        "label": "Spiritual advice",
+        "detail": "Consider what stance or principle the upper triangle suggests.",
+        "row": 2,
+        "column": 2
+      },
+      {
+        "number": 4,
+        "label": "Unconscious desires",
+        "detail": "Consider what may be drawing you to act beneath your stated purpose.",
+        "row": 5,
+        "column": 1
+      },
+      {
+        "number": 5,
+        "label": "Conscious desires",
+        "detail": "Consider what you recognize and can name about what you want.",
+        "row": 5,
+        "column": 3
+      },
+      {
+        "number": 6,
+        "label": "Practical advice",
+        "detail": "Consider one change or step you can evaluate before acting.",
+        "row": 4,
+        "column": 2
+      },
+      {
+        "number": 7,
+        "label": "Outcome if you proceed now",
+        "detail": "Read the center in light of the whole spread and the action in your question.",
+        "row": 3,
+        "column": 2
+      }
+    ],
+    "revealGroups": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "citations": [
+      [
+        "kraig-modern-magick",
+        "lesson one, pp. 20–23"
+      ]
+    ]
+  },
+  "cards": [
+    {
+      "number": 0,
+      "name": "The Fool",
+      "aliases": [],
+      "upright": "An impulsive leap can ask more of you than you meant to spend. Look for where exuberance is shaping the decision.",
+      "reversed": "Hesitation and carelessness can occur together. Examine the small hazard you keep putting off or overlooking.",
+      "reflection": "What single fact would help you tell a worthwhile risk from avoidable waste?",
+      "path": 11,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 0"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 11"
+        ]
+      ],
+      "displayName": "The Fool",
+      "art": {
+        "file": "00.webp",
+        "width": 250,
+        "height": 419,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_00_The_Fool.png"
+      }
+    },
+    {
+      "number": 1,
+      "name": "The Magician",
+      "aliases": [],
+      "upright": "A deliberate use of a practiced skill can bring an idea into reach. Identify the instrument or ability you already have.",
+      "reversed": "Confidence may be running ahead of skill, or a real talent may be used for the wrong aim. Check how you mean to use it.",
+      "reflection": "What could you demonstrate with the tools already on the table?",
+      "path": 12,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 1"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 12"
+        ]
+      ],
+      "displayName": "The Magician",
+      "art": {
+        "file": "01.webp",
+        "width": 250,
+        "height": 433,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_01_The_Magician.png"
+      }
+    },
+    {
+      "number": 2,
+      "name": "The High Priestess",
+      "aliases": [],
+      "upright": "Bring learning to bear on the situation. A careful question, a teacher, or a source worth studying may open the next step.",
+      "reversed": "A little information can feel like understanding. Go back to the source and check which parts you can explain.",
+      "reflection": "Which question would expose the gap between what you know and what you assume?",
+      "path": 13,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 2"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 13"
+        ]
+      ],
+      "displayName": "The High Priestess",
+      "art": {
+        "file": "02.webp",
+        "width": 250,
+        "height": 429,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_02_The_High_Priestess.png"
+      }
+    },
+    {
+      "number": 3,
+      "name": "The Empress",
+      "aliases": [],
+      "upright": "A creative idea has material to grow from. Give it a form you can add to, tend, or share.",
+      "reversed": "Indecision can hold a good idea in place until it loses momentum. Pick out the stalled choice.",
+      "reflection": "What small piece of the idea could take shape this week?",
+      "path": 14,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 3"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 14"
+        ]
+      ],
+      "displayName": "The Empress",
+      "art": {
+        "file": "03.webp",
+        "width": 250,
+        "height": 427,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_03_The_Empress.png"
+      }
+    },
+    {
+      "number": 4,
+      "name": "The Emperor",
+      "aliases": [],
+      "upright": "A defined plan and a reasoned decision can make authority effective. Give each commitment a clear scope.",
+      "reversed": "Reactive decisions or barriers in the plan can frustrate otherwise sound work. Find where responsibility is unclear.",
+      "reflection": "What constraint would support the work, and whose responsibility would it be to maintain it?",
+      "path": 15,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 4"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 15"
+        ]
+      ],
+      "displayName": "The Emperor",
+      "art": {
+        "file": "04.webp",
+        "width": 250,
+        "height": 429,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_04_The_Emperor.png"
+      }
+    },
+    {
+      "number": 5,
+      "name": "The Hierophant",
+      "aliases": [],
+      "upright": "Mercy can come from a choice you make or from someone whose example is worth following. Look for kindness that can be put into practice.",
+      "reversed": "A kind response may become overindulgence. Examine whether an exception leaves an ongoing difficulty unaddressed.",
+      "reflection": "Where would a compassionate limit help the person involved?",
+      "path": 16,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 5"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 16"
+        ]
+      ],
+      "displayName": "The Hierophant",
+      "art": {
+        "file": "05.webp",
+        "width": 250,
+        "height": 431,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_05_The_Hierophant.png"
+      }
+    },
+    {
+      "number": 6,
+      "name": "The Lovers",
+      "aliases": [],
+      "upright": "Affection or a new relationship may be opening, or a test may offer the chance to follow through on your intent.",
+      "reversed": "A bond may fall away or a test may have exposed a weakness. Give that disappointment a specific name.",
+      "reflection": "Which commitment or expectation is being tested by this question?",
+      "path": 17,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 6"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 17"
+        ]
+      ],
+      "displayName": "The Lovers",
+      "art": {
+        "file": "06.webp",
+        "width": 250,
+        "height": 428,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_06_The_Lovers.png"
+      }
+    },
+    {
+      "number": 7,
+      "name": "The Chariot",
+      "aliases": [],
+      "upright": "Effort has gained traction against a specific obstacle. Name the barrier and what helped you move past it.",
+      "reversed": "Resistance may exceed what the present strategy can handle. Locate the obstacle that is stopping progress.",
+      "reflection": "What evidence would tell you that the route is working?",
+      "path": 18,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 7"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 18"
+        ]
+      ],
+      "displayName": "The Chariot",
+      "art": {
+        "file": "07.webp",
+        "width": 250,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_07_The_Chariot.png"
+      }
+    },
+    {
+      "number": 8,
+      "name": "Strength",
+      "aliases": [],
+      "upright": "In Kraig’s reading, inner or spiritual resolve is the resource. Consider the conviction that helps you keep your course.",
+      "reversed": "The emphasis shifts to physical power. Look at the capacity, effort, or endurance that the task requires.",
+      "reflection": "Which part of the problem depends on steadiness of purpose, and which part depends on material effort?",
+      "path": 19,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 8"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 19"
+        ]
+      ],
+      "displayName": "Strength",
+      "art": {
+        "file": "08.webp",
+        "width": 250,
+        "height": 431,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_08_Strength.png"
+      }
+    },
+    {
+      "number": 9,
+      "name": "The Hermit",
+      "aliases": [],
+      "upright": "Deliberate caution can support serious study or spiritual progress. Take the time the work genuinely needs.",
+      "reversed": "Fear can turn caution into delay or prompt an unwise decision. Look for the information that might let you move.",
+      "reflection": "What are you able to learn by waiting for a defined period?",
+      "path": 20,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 9"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 20"
+        ]
+      ],
+      "displayName": "The Hermit",
+      "art": {
+        "file": "09.webp",
+        "width": 250,
+        "height": 427,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_09_The_Hermit.png"
+      }
+    },
+    {
+      "number": 10,
+      "name": "Wheel of Fortune",
+      "aliases": [],
+      "upright": "Circumstances may be turning in your favor. Notice the opening and consider how you can use it.",
+      "reversed": "Unfavorable circumstances may frustrate a well-prepared effort. Leave room for a contingency.",
+      "reflection": "Which part of the result depends on conditions outside your control?",
+      "path": 21,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 10"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 21"
+        ]
+      ],
+      "displayName": "Wheel of Fortune",
+      "art": {
+        "file": "10.webp",
+        "width": 250,
+        "height": 435,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_10_Wheel_of_Fortune.png"
+      }
+    },
+    {
+      "number": 11,
+      "name": "Justice",
+      "aliases": [],
+      "upright": "Compare what people gave, received, and agreed to. Use one standard of evidence for all parties.",
+      "reversed": "Unequal standards or lodged prejudices can tip a judgment. Examine what you credited or dismissed and why.",
+      "reflection": "What piece of evidence could change the balance of your assessment?",
+      "path": 22,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 11"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 22"
+        ]
+      ],
+      "displayName": "Justice",
+      "art": {
+        "file": "11.webp",
+        "width": 250,
+        "height": 431,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_11_Justice.png"
+      }
+    },
+    {
+      "number": 12,
+      "name": "The Hanged Man",
+      "aliases": [],
+      "upright": "A voluntary cost or surrender may bring insight. Name what you are prepared to give up and what that may let you see.",
+      "reversed": "Self-interest or pressure to belong can distort the purpose of a sacrifice. Examine who benefits from the concession.",
+      "reflection": "What would you give freely if nobody were watching?",
+      "path": 23,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 12"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 23"
+        ]
+      ],
+      "displayName": "The Hanged Man",
+      "art": {
+        "file": "12.webp",
+        "width": 250,
+        "height": 440,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_12_The_Hanged_Man.png"
+      }
+    },
+    {
+      "number": 13,
+      "name": "Death",
+      "aliases": [],
+      "upright": "A change can carry a situation into a different stage. Give the ending and the emerging form their own descriptions.",
+      "reversed": "Stagnation can keep an old arrangement in place past its usefulness. Look for the routine that keeps recreating it.",
+      "reflection": "What part of the prior arrangement is ready to be retired?",
+      "path": 24,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 13"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 24"
+        ]
+      ],
+      "displayName": "Death",
+      "art": {
+        "file": "13.webp",
+        "width": 250,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_13_Death.png"
+      }
+    },
+    {
+      "number": 14,
+      "name": "Temperance",
+      "aliases": [],
+      "upright": "Bring two unlike approaches into a workable proportion. Start with a combination small enough to adjust.",
+      "reversed": "Conflicting interests may make a proposed mixture unstable. Ask what each part is trying to preserve.",
+      "reflection": "Where could two approaches share a purpose while retaining their differences?",
+      "path": 25,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 14"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 25"
+        ]
+      ],
+      "displayName": "Temperance",
+      "art": {
+        "file": "14.webp",
+        "width": 250,
+        "height": 434,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_14_Temperance.png"
+      }
+    },
+    {
+      "number": 15,
+      "name": "The Devil",
+      "aliases": [],
+      "upright": "In this reading, a consequential development has momentum of its own and can eventually serve a constructive purpose.",
+      "reversed": "The same sense of momentum can develop harmfully. Pay attention to where a damaging outcome can still be limited.",
+      "reflection": "Where do you still have a choice, even if some part of the situation will move ahead?",
+      "path": 26,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 15"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 26"
+        ]
+      ],
+      "displayName": "The Devil",
+      "art": {
+        "file": "15.webp",
+        "width": 250,
+        "height": 440,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_15_The_Devil.png"
+      }
+    },
+    {
+      "number": 16,
+      "name": "The Tower",
+      "aliases": [],
+      "upright": "A disruption may upset the structure you have been relying on. Identify what is most exposed and needs attention first.",
+      "reversed": "The disruption has a smaller reach in Kraig’s reading. Isolate the damaged part before reconsidering the whole structure.",
+      "reflection": "What would have to change now, and what still works?",
+      "path": 27,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 14, card 16"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 27"
+        ]
+      ],
+      "displayName": "The Tower",
+      "art": {
+        "file": "16.webp",
+        "width": 250,
+        "height": 433,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_16_The_Tower.png"
+      }
+    },
+    {
+      "number": 17,
+      "name": "The Star",
+      "aliases": [],
+      "upright": "Hope can make a future effort worth beginning. Give the prospect a concrete first step.",
+      "reversed": "A promise or expectation may have yielded little. Check whether your hopes have anywhere to take root.",
+      "reflection": "What would count as a small, visible sign of progress?",
+      "path": 28,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 15, card 17"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 28"
+        ]
+      ],
+      "displayName": "The Star",
+      "art": {
+        "file": "17.webp",
+        "width": 250,
+        "height": 431,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_17_The_Star.png"
+      }
+    },
+    {
+      "number": 18,
+      "name": "The Moon",
+      "aliases": [],
+      "upright": "There may be misleading appearances or undisclosed opposition. Check what you can verify before treating a suspicion as information.",
+      "reversed": "A misleading detail may be minor. Look for an ordinary omission or misunderstanding before enlarging it into a story.",
+      "reflection": "Which part of your account has evidence, and which part rests on an inference?",
+      "path": 29,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 15, card 18"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 29"
+        ]
+      ],
+      "displayName": "The Moon",
+      "art": {
+        "file": "18.webp",
+        "width": 250,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_18_The_Moon.png"
+      }
+    },
+    {
+      "number": 19,
+      "name": "The Sun",
+      "aliases": [],
+      "upright": "Pleasure or contentment may be available in the situation. Identify what experience is sustaining it.",
+      "reversed": "The same ease may be brief or modest. Look for a small satisfaction worth recognizing.",
+      "reflection": "What ordinary detail would you choose to enjoy again?",
+      "path": 30,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 15, card 19"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 30"
+        ]
+      ],
+      "displayName": "The Sun",
+      "art": {
+        "file": "19.webp",
+        "width": 250,
+        "height": 431,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_19_The_Sun.png"
+      }
+    },
+    {
+      "number": 20,
+      "name": "Judgement",
+      "aliases": [
+        "Judgment"
+      ],
+      "upright": "A period of renewal may be beginning. Consider a responsibility or effort you are ready to take up again.",
+      "reversed": "A setback or delay may interrupt that renewal. Identify what needs to happen before the restart can take hold.",
+      "reflection": "What would show that you can resume with a better footing?",
+      "path": 31,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 15, card 20"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 31"
+        ]
+      ],
+      "displayName": "Judgement",
+      "art": {
+        "file": "20.webp",
+        "width": 250,
+        "height": 430,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_20_Judgement.png"
+      }
+    },
+    {
+      "number": 21,
+      "name": "The Universe",
+      "aliases": [
+        "The World",
+        "World",
+        "Universe"
+      ],
+      "upright": "Separate efforts come together in a successful completion. Look for the final action that lets you close the work.",
+      "reversed": "Work may stall, fall short, or produce an unwelcome result. Check what remains unfinished and who carries the consequence.",
+      "reflection": "How would you recognize completion if you had to describe it to another person?",
+      "path": 32,
+      "citations": [
+        [
+          "kraig-modern-magick",
+          "lesson one, p. 15, card 21"
+        ],
+        [
+          "kraig-modern-magick",
+          "lesson six, p. 245, path 32"
+        ]
+      ],
+      "displayName": "The World",
+      "art": {
+        "file": "21.webp",
+        "width": 250,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_1910_-_21_The_World.png"
+      }
+    }
+  ],
+  "cardNotesIntro": "The positions describe the role each card plays. The upright and reversed notes adapt Kraig’s own readings, and the study questions are original to Covenstead."
+}

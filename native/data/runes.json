@@ -1,0 +1,533 @@
+{
+  "intro": {
+    "title": "Read the runes",
+    "history": "Runes were letters before they became this reading tool. This set uses the 24 Elder Futhark characters. The surviving Old English, Norwegian and Icelandic rune poems belong to later rune traditions, with changes in letters and names. They are valuable sources for imagery, not an ancient instruction manual for this spread.",
+    "interpretation": "The names shown are common modern labels based on reconstructed or later rune names; spelling and some identifications remain uncertain. Each meaning and reflection below is newly written for Covenstead, drawing primarily on imagery in Bruce Dickins’s 1915 translation of the Old English Rune Poem. They are contemporary prompts for thought, not translations of historical divination rules."
+  },
+  "readingNote": "Choose a single rune for one focus, or draw three different runes for Past, Present and Possible path. The three-position method is a modern reading convention. Here the last position invites reflection on a direction you could take; it does not declare a fixed future. This reader uses 24 runes, with no reversals and no blank rune.",
+  "spreads": [
+    {
+      "id": "single",
+      "label": "Single rune",
+      "positions": [
+        "Your focus"
+      ]
+    },
+    {
+      "id": "three",
+      "label": "Three runes",
+      "positions": [
+        "Past",
+        "Present",
+        "Possible path"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dickins-poems",
+      "title": "Rune poems: translation by Bruce Dickins (1915)",
+      "organization": "Bruce Dickins, Cambridge University Press; primary text reproduced by Wikisource",
+      "url": "https://en.wikisource.org/wiki/Rune_poems#Translation_(Dickins_1915)",
+      "scope": "Primary literary imagery, especially the later Old English rune poem. Contemporary interpretations are newly written and are not presented as original ancient meanings.",
+      "web_ref": "turn245935827view0"
+    },
+    {
+      "id": "dickins-alphabet",
+      "title": "The Runic Alphabet, from Runic and Heroic Poems (1915)",
+      "organization": "Bruce Dickins, Cambridge University Press; scan-backed transcription at Wikisource",
+      "url": "https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Alphabet",
+      "scope": "Contrasts the earliest 24-character sequence with the later Anglo-Saxon and Scandinavian alphabets.",
+      "web_ref": "turn251671945view0"
+    },
+    {
+      "id": "unicode-runic",
+      "title": "Unicode Runic character chart",
+      "organization": "Unicode Consortium",
+      "url": "https://www.unicode.org/charts/PDF/U16A0.pdf",
+      "scope": "Character encoding and glyph identities; fonts may show legitimate stylistic variants.",
+      "web_ref": "turn245935827view1"
+    },
+    {
+      "id": "macfie-casting",
+      "title": "Rune Casting",
+      "organization": "MacFie’s Wand and Wizard Shop",
+      "url": "https://www.macfies.com/rune-casting.html",
+      "scope": "A modern practitioner/commercial teaching example of a single draw and a past/present/future three-rune layout. Cited only for its own contemporary method, not as historical authority or evidence of prediction. Covenstead adapts the third label to Possible path.",
+      "web_ref": "turn729495713view2"
+    },
+    {
+      "id": "freya-three",
+      "title": "The Three Rune Reading",
+      "organization": "Freya Runestones",
+      "url": "https://www.freyarunes.com/5reads.html",
+      "scope": "A second publicly accessible practitioner example: three unseen runes placed side by side, with situation/challenge/action positions. Demonstrates variation among contemporary spreads.",
+      "web_ref": "turn251671945view1"
+    }
+  ],
+  "runes": [
+    {
+      "id": "fehu",
+      "name": "Fehu",
+      "archived_name": "Feh",
+      "legacyName": "Feh",
+      "legacyImage": "Images/feh.jpg",
+      "glyph": "ᚠ",
+      "codepoint": "U+16A0",
+      "unicode_name": "RUNIC LETTER FEHU FEOH FE F",
+      "keyword": "Resources & generosity",
+      "meaning": "Consider what you have and how it moves through your life. Money, time, knowledge and care become useful through thoughtful exchange. Notice where sharing strengthens a relationship, and where keeping a clear limit protects something essential.",
+      "reflection": "What resource could you use or share more thoughtfully in this situation?",
+      "poemBasis": "Old English Feoh: wealth brings comfort and carries an obligation to give.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "uruz",
+      "name": "Uruz",
+      "archived_name": "Ur",
+      "legacyName": "Ur",
+      "legacyImage": "Images/ur.jpg",
+      "glyph": "ᚢ",
+      "codepoint": "U+16A2",
+      "unicode_name": "RUNIC LETTER URUZ UR U",
+      "keyword": "Strength & resolve",
+      "meaning": "The wild ox offers an image of strength that is alive and difficult to tame. Consider the capacity you already possess, the work it can sustain, and the difference between steady courage and simply forcing a result.",
+      "reflection": "Where would patient strength serve you better than a sudden show of force?",
+      "poemBasis": "Old English Ur: the powerful, horned aurochs ranges the moor.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "thurisaz",
+      "name": "Thurisaz",
+      "archived_name": "Thurisaz",
+      "legacyName": "Thurisaz",
+      "legacyImage": "Images/thurs.jpg",
+      "glyph": "ᚦ",
+      "codepoint": "U+16A6",
+      "unicode_name": "RUNIC LETTER THURISAZ THURS THORN",
+      "keyword": "Boundaries & caution",
+      "meaning": "A thorn asks for attention before contact. Pause where urgency, anger or pressure is narrowing your choices. A useful boundary can protect your time and dignity without becoming a weapon against someone else or a wall against every possibility.",
+      "reflection": "What boundary needs stating clearly, and what might improve if you pause first?",
+      "poemBasis": "Old English Thorn: a sharp thorn hurts anyone who presses against it; the later name differs.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "ansuz",
+      "name": "Ansuz",
+      "archived_name": "Ass",
+      "legacyName": "Ass",
+      "legacyImage": "Images/ass.jpg",
+      "glyph": "ᚨ",
+      "codepoint": "U+16A8",
+      "unicode_name": "RUNIC LETTER ANSUZ A",
+      "keyword": "Words & understanding",
+      "meaning": "Speech can carry knowledge, reassurance or confusion. Listen for the question beneath the words, and notice whose voice has been missing. This rune invites a clearer conversation, careful learning and the willingness to revise an idea when understanding grows.",
+      "reflection": "What needs to be said, heard or checked before you decide what comes next?",
+      "poemBasis": "Old English Os: the mouth as the beginning of speech and a support for wisdom.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "raidho",
+      "name": "Raidho",
+      "archived_name": "Reid",
+      "legacyName": "Reid",
+      "legacyImage": "Images/reid.jpg",
+      "glyph": "ᚱ",
+      "codepoint": "U+16B1",
+      "unicode_name": "RUNIC LETTER RAIDO RAD REID R",
+      "keyword": "Journey & direction",
+      "meaning": "A journey looks different from the comfort of home than from the road itself. Consider the next practical step, the pace you can maintain and the companions who share the route. Movement becomes useful when it has a considered direction.",
+      "reflection": "Is your next step taking you toward what matters, at a pace you can sustain?",
+      "poemBasis": "Old English Rad: riding seems easy indoors but demands effort on the road.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "kenaz",
+      "name": "Kenaz",
+      "archived_name": "Kenaz",
+      "legacyName": "Kenaz",
+      "legacyImage": "Images/ken.jpg",
+      "glyph": "ᚲ",
+      "codepoint": "U+16B2",
+      "unicode_name": "RUNIC LETTER KAUNA",
+      "keyword": "Illumination & craft",
+      "meaning": "A torch illuminates a limited space well. Bring attention to one question, skill or unfinished piece of work. Understanding may grow through making, studying or explaining something clearly, rather than waiting for the entire path to become visible at once.",
+      "reflection": "What small part of this situation could you understand or improve through focused attention?",
+      "poemBasis": "Old English Cen: a bright torch burns in the hall; other rune-poem traditions differ.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "gebo",
+      "name": "Gebo",
+      "archived_name": "Gifu",
+      "legacyName": "Gifu",
+      "legacyImage": "Images/gifu.jpg",
+      "glyph": "ᚷ",
+      "codepoint": "U+16B7",
+      "unicode_name": "RUNIC LETTER GEBO GYFU G",
+      "keyword": "Gift & reciprocity",
+      "meaning": "A gift creates an opportunity for connection. Consider how giving and receiving are balanced, whether an offer is freely made, and what support would actually help. Generosity need not erase your limits, and gratitude need not become an unpayable debt.",
+      "reflection": "What would a freely chosen and fair exchange look like for everyone involved?",
+      "poemBasis": "Old English Gyfu: generosity brings honour and provides support for people in need.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "wunjo",
+      "name": "Wunjo",
+      "archived_name": "Wunjo",
+      "legacyName": "Wunjo",
+      "legacyImage": "Images/wunjo.jpg",
+      "glyph": "ᚹ",
+      "codepoint": "U+16B9",
+      "unicode_name": "RUNIC LETTER WUNJO WYNN W",
+      "keyword": "Joy & belonging",
+      "meaning": "Joy can be quiet: enough shelter, companionship and a moment without worry. Notice the conditions that let you feel at ease. This rune invites you to recognise what already nourishes you and to make a little more room for it.",
+      "reflection": "Where is there already enough, and what helps you feel welcome and at home?",
+      "poemBasis": "Old English Wynn: happiness is pictured with relief from sorrow, prosperity and a good home.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "hagalaz",
+      "name": "Hagalaz",
+      "archived_name": "Hagaz",
+      "legacyName": "Hagaz",
+      "legacyImage": "Images/hagal.jpg",
+      "glyph": "ᚺ",
+      "codepoint": "U+16BA",
+      "unicode_name": "RUNIC LETTER HAGLAZ H",
+      "keyword": "Disruption & adaptation",
+      "meaning": "Hail arrives with force, then changes into water. When a plan is interrupted, distinguish what you can influence from what must be met as it is. Give yourself room to adjust, preserve what matters, and reconsider the shape of the work.",
+      "reflection": "What can you protect now, and what needs a different approach after the interruption?",
+      "poemBasis": "Old English Haegl: hail is driven by wind and eventually melts into water.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "nauthiz",
+      "name": "Nauthiz",
+      "archived_name": "Neid",
+      "legacyName": "Neid",
+      "legacyImage": "Images/neid.jpg",
+      "glyph": "ᚾ",
+      "codepoint": "U+16BE",
+      "unicode_name": "RUNIC LETTER NAUDIZ NYD NAUD N",
+      "keyword": "Need & resourcefulness",
+      "meaning": "Constraint can reveal a need that busyness has concealed. Name the real difficulty before taking on another obligation. Look for a modest source of support or a workable adjustment, while remembering that hardship is not something you must romanticise or face alone.",
+      "reflection": "Which need is most immediate, and what practical support could help you meet it?",
+      "poemBasis": "Old English Nyd: distress weighs on the heart, but attending to it can become helpful.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "isa",
+      "name": "Isa",
+      "archived_name": "Iss",
+      "legacyName": "Iss",
+      "legacyImage": "Images/iss.jpg",
+      "glyph": "ᛁ",
+      "codepoint": "U+16C1",
+      "unicode_name": "RUNIC LETTER ISAZ IS ISS I",
+      "keyword": "Stillness & restraint",
+      "meaning": "Ice can be beautiful and difficult to cross. A pause may offer space to observe, yet stillness can also become avoidance. Consider whether this moment asks for rest, preparation or one careful movement, rather than either rushing ahead or remaining fixed.",
+      "reflection": "What becomes clearer when you stop, and what would make a careful next move possible?",
+      "poemBasis": "Old English Is: ice is cold, shining and slippery despite its beauty.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "jera",
+      "name": "Jera",
+      "archived_name": "Jara",
+      "legacyName": "Jara",
+      "legacyImage": "Images/jara.jpg",
+      "glyph": "ᛃ",
+      "codepoint": "U+16C3",
+      "unicode_name": "RUNIC LETTER JERAN J",
+      "keyword": "Seasons & harvest",
+      "meaning": "A harvest grows from conditions and care over time. Consider the stage your work has reached: beginning, tending, gathering or resting. Give credit to steady effort, and ask whether your expectations allow enough time for the process you have actually begun.",
+      "reflection": "What season is this undertaking in, and what kind of care belongs to that stage?",
+      "poemBasis": "Old English Ger: the fruitful season brings produce and shared joy.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "eihwaz",
+      "name": "Eihwaz",
+      "archived_name": "Eoh",
+      "legacyName": "Eoh",
+      "legacyImage": "Images/eoh.jpg",
+      "glyph": "ᛇ",
+      "codepoint": "U+16C7",
+      "unicode_name": "RUNIC LETTER IWAZ EOH",
+      "keyword": "Roots & endurance",
+      "meaning": "The rooted tree offers a picture of steadiness without complete immobility. Consider the practices, relationships and convictions that support you during change. Resilience can mean staying connected to those roots while allowing an old habit or an unhelpful expectation to soften.",
+      "reflection": "Which roots support you, and where could flexibility make that support more useful?",
+      "poemBasis": "Old English Eoh: the yew stands firmly through its roots and is valued on an estate.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "perthro",
+      "name": "Perthro",
+      "archived_name": "Pertra",
+      "legacyName": "Pertra",
+      "legacyImage": "Images/pertra.jpg",
+      "glyph": "ᛈ",
+      "codepoint": "U+16C8",
+      "unicode_name": "RUNIC LETTER PERTHO PEORTH P",
+      "keyword": "Uncertainty & possibility",
+      "meaning": "Some questions remain open. Rather than filling every gap with a confident story, consider what you know, what you are guessing and what you could learn. Leave room for play, surprise and a choice that remains yours to make.",
+      "reflection": "What are you assuming, and what possibility appears when you allow the answer to remain open?",
+      "poemBasis": "Old English Peorð: communal amusement in a hall; the name’s precise referent is uncertain.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "algiz",
+      "name": "Algiz",
+      "archived_name": "Algiz",
+      "legacyName": "Algiz",
+      "legacyImage": "Images/algiz.jpg",
+      "glyph": "ᛉ",
+      "codepoint": "U+16C9",
+      "unicode_name": "RUNIC LETTER ALGIZ EOLHX",
+      "keyword": "Awareness & protection",
+      "meaning": "Protection begins with noticing where you stand. Consider the people, routines and boundaries that help you feel secure, and whether an attractive situation has an overlooked edge. Choose a grounded precaution or a clear request for support rather than assuming invulnerability.",
+      "reflection": "What deserves closer attention, and which practical boundary or ally would help protect it?",
+      "poemBasis": "Old English Eolh: a marsh plant can wound those who touch it; identification and name history are debated.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "sowilo",
+      "name": "Sowilo",
+      "archived_name": "Sol",
+      "legacyName": "Sol",
+      "legacyImage": "Images/sol.jpg",
+      "glyph": "ᛊ",
+      "codepoint": "U+16CA",
+      "unicode_name": "RUNIC LETTER SOWILO S",
+      "keyword": "Light & orientation",
+      "meaning": "Sunlight offers a point of orientation during a difficult passage. Look for the fact, value or source of encouragement that makes your direction clearer. Confidence is most useful when it helps you see the next step without overlooking the conditions around you.",
+      "reflection": "What reliable light can guide your next choice, without hiding what still needs attention?",
+      "poemBasis": "Old English Sigel: the sun encourages seafarers until their vessel reaches land.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "tiwaz",
+      "name": "Tiwaz",
+      "archived_name": "Tyr",
+      "legacyName": "Tyr",
+      "legacyImage": "Images/tyr.jpg",
+      "glyph": "ᛏ",
+      "codepoint": "U+16CF",
+      "unicode_name": "RUNIC LETTER TIWAZ TIR TYR T",
+      "keyword": "Integrity & commitment",
+      "meaning": "A dependable guide keeps its course. Consider the promise, principle or responsibility you want to hold steady. Acting with integrity may require a difficult conversation or a fair limit, but it also includes recognising when a commitment must be honestly renegotiated.",
+      "reflection": "Which principle should guide this decision, and how can you act on it fairly?",
+      "poemBasis": "Old English Tir: a guiding star keeps its course and does not fail.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "berkano",
+      "name": "Berkano",
+      "archived_name": "Bjarka",
+      "legacyName": "Bjarka",
+      "legacyImage": "Images/bjarka.jpg",
+      "glyph": "ᛒ",
+      "codepoint": "U+16D2",
+      "unicode_name": "RUNIC LETTER BERKANAN BEORC BJARKAN B",
+      "keyword": "Growth & care",
+      "meaning": "New growth benefits from conditions that protect without confining. Consider what is young or vulnerable in this situation: a relationship, a project or a changed habit. Offer steady attention, allow mistakes, and resist measuring a beginning by the demands of maturity.",
+      "reflection": "What is beginning to grow, and what care would help it develop at its own pace?",
+      "poemBasis": "Old English Beorc: leafy growth and new shoots; Dickins calls the tree poplar, while Norse poems name birch.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "ehwaz",
+      "name": "Ehwaz",
+      "archived_name": "Eh",
+      "legacyName": "Eh",
+      "legacyImage": "Images/eh.jpg",
+      "glyph": "ᛖ",
+      "codepoint": "U+16D6",
+      "unicode_name": "RUNIC LETTER EHWAZ EH E",
+      "keyword": "Partnership & movement",
+      "meaning": "A horse and rider suggest movement made possible through relationship. Consider how trust, communication and shared pace affect your progress. Notice whether everyone can contribute and whether the plan honours different capacities, rather than treating another person as a means to an end.",
+      "reflection": "What would make this partnership more trustworthy, balanced and able to move forward together?",
+      "poemBasis": "Old English Eh: the horse brings joy, conversation and comfort to its human companions.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "mannaz",
+      "name": "Mannaz",
+      "archived_name": "Mannaz",
+      "legacyName": "Mannaz",
+      "legacyImage": "Images/mannaz.jpg",
+      "glyph": "ᛗ",
+      "codepoint": "U+16D7",
+      "unicode_name": "RUNIC LETTER MANNAZ MAN M",
+      "keyword": "Humanity & community",
+      "meaning": "You act as an individual within relationships that shape your life. Consider whose knowledge you need, what help you can offer, and where ordinary human limitations call for patience. Belonging grows through attention to real people, not an ideal of perfect agreement.",
+      "reflection": "Who else belongs in this conversation, and what might you learn by seeing their perspective?",
+      "poemBasis": "Old English Mann: affection among kin is set beside the shared fact of human mortality.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "laguz",
+      "name": "Laguz",
+      "archived_name": "Lagaz",
+      "legacyName": "Lagaz",
+      "legacyImage": "Images/lagaz.jpg",
+      "glyph": "ᛚ",
+      "codepoint": "U+16DA",
+      "unicode_name": "RUNIC LETTER LAUKAZ LAGU LOGR L",
+      "keyword": "Depth & navigation",
+      "meaning": "Water can carry you and exceed your control. Attend to feeling without treating every feeling as an instruction. Consider what is moving beneath the surface, what conditions you can observe, and which steady support would help you navigate uncertainty with care.",
+      "reflection": "What are you feeling, what can you verify, and what would help you find your bearings?",
+      "poemBasis": "Old English Lagu: the sea feels vast and its waves unsettle those aboard a small vessel.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "ingwaz",
+      "name": "Ingwaz",
+      "archived_name": "Ing",
+      "legacyName": "Ing",
+      "legacyImage": "Images/ing.jpg",
+      "glyph": "ᛜ",
+      "codepoint": "U+16DC",
+      "unicode_name": "RUNIC LETTER INGWAZ",
+      "keyword": "Gathering & release",
+      "meaning": "A story can reach a point where its central figure departs and something must continue differently. Consider what has gathered strength, what is ready to be completed, and what you want to carry forward. Release can make room without dismissing what mattered.",
+      "reflection": "What is ready to conclude or move on, and what should you carry from it?",
+      "poemBasis": "Old English Ing: the named figure is seen among the East-Danes and later journeys away.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "dagaz",
+      "name": "Dagaz",
+      "archived_name": "Dagaz",
+      "legacyName": "Dagaz",
+      "legacyImage": "Images/dagaz.jpg",
+      "glyph": "ᛞ",
+      "codepoint": "U+16DE",
+      "unicode_name": "RUNIC LETTER DAGAZ DAEG D",
+      "keyword": "Daylight & perspective",
+      "meaning": "Daylight changes what can be seen and done. Look for a fresh perspective that makes a familiar difficulty more workable. A turning point may be a modest recognition rather than a dramatic event, especially when its benefit can be shared with others.",
+      "reflection": "What looks different in clearer light, and how could that understanding help someone beyond you?",
+      "poemBasis": "Old English Dæg: daylight brings hope and usefulness to rich and poor alike.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    },
+    {
+      "id": "othala",
+      "name": "Othala",
+      "archived_name": "Odal",
+      "legacyName": "Odal",
+      "legacyImage": "Images/odal.jpg",
+      "glyph": "ᛟ",
+      "codepoint": "U+16DF",
+      "unicode_name": "RUNIC LETTER OTHALAN ETHEL O",
+      "keyword": "Home & inheritance",
+      "meaning": "Home can include a place, a practice or the care passed between people. Consider what you have inherited and what you choose to preserve, change or share. Belonging is strengthened by responsibility and welcome, rather than by making ancestry a measure of worth.",
+      "reflection": "What inheritance serves you well, and what can you shape into a more welcoming home?",
+      "poemBasis": "Old English Eþel: an estate is cherished when its inhabitants can enjoy it properly.",
+      "source_ids": [
+        "dickins-poems",
+        "dickins-alphabet",
+        "unicode-runic"
+      ]
+    }
+  ],
+  "editorNotes": [
+    "The 1915 Dickins edition is public domain in the United States. No translated verse is reproduced verbatim here; the text is original paraphrase and reflection.",
+    "Unicode Ingwaz uses U+16DC, the simple diamond Elder Futhark form; U+16DD is the alternative Anglo-Saxon Ing form.",
+    "Dagaz precedes Othala in this Elder Futhark ordering; the original page listed Odal before Dagaz.",
+    "Perthro has an uncertain name and referent. Algiz/Eolh, Kenaz/Cen and Berkano/Beorc also need care when comparing names across the later poems.",
+    "The current three-position method is not attributed to Tacitus. The accessible practitioner pages demonstrate use, not historical or scientific authority."
+  ]
+}
